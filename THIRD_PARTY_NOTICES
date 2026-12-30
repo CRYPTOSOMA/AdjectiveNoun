@@ -1,0 +1,25 @@
+The code in this repository and in the adjectivenoun npm package is CC0 1.0: see LICENSE.
+The word lists are not. They are listed here with their sources and license.
+
+Word lists
+----------
+
+Files:   list-builder/adjectives.txt and list-builder/nouns.txt in the repository,
+         lists.js in the npm package
+License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). What comes from
+         Wiktionary is also under the GFDL (https://www.gnu.org/licenses/fdl-1.3.html).
+         The lists stay under these terms.
+
+Source:  Wiktionary (https://en.wiktionary.org/), by its contributors, through the English
+         dump of 2026-10-30 from kaikki.org (https://kaikki.org/dictionary/English/),
+         made with wiktextract (https://github.com/tatuylonen/wiktextract)
+Changes: only the spellings of adjectives and nouns are kept, then filtered, capitalised
+         and deduplicated by the rules in list-builder/build.mjs
+
+Source:  wordfreq (https://github.com/rspeer/wordfreq), by Robyn Speer, its large English list
+Changes: used only to choose which words are common enough to keep; no frequencies are included
+Credits: wordfreq's data is built from, among others, Google Books Ngrams
+         (http://books.google.com/ngrams), Wikipedia, the Leeds Internet Corpus, ParaCrawl,
+         OpenSubtitles (http://www.opensubtitles.org/) through OPUS, and the SUBTLEX word lists
+         by Marc Brysbaert et al., which are freely available
+         (http://crr.ugent.be/programs-data/subtitle-frequencies)

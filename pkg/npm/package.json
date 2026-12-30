@@ -1,0 +1,24 @@
+{
+  "name": "adjectivenoun",
+  "version": "0.1.0-beta",
+  "description": "Hashes any input to an AdjectiveNoun name that is modern and easy to say, every name equally likely. Built on SpeckHashX. Beta: outputs are subject to change.",
+  "type": "module",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "files": ["index.js", "index.d.ts", "core.js", "lists.js", "THIRD_PARTY_NOTICES"],
+  "scripts": {
+    "build": "bun build.js",
+    "test": "bun build.js && bun test",
+    "prepack": "bun build.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CRYPTOSOMA/AdjectiveNoun.git",
+    "directory": "pkg/npm"
+  },
+  "dependencies": {
+    "speckhashx": "1.4.0"
+  },
+  "license": "CC0-1.0",
+  "keywords": ["hash", "names", "wordlist", "speckhashx", "wiktionary"]
+}

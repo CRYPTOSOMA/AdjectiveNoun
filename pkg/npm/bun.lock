@@ -1,0 +1,15 @@
+{
+  "lockfileVersion": 2,
+  "configVersion": 1,
+  "workspaces": {
+    "": {
+      "name": "adjectivenoun",
+      "dependencies": {
+        "speckhashx": "1.4.0",
+      },
+    },
+  },
+  "packages": {
+    "speckhashx": ["speckhashx@1.4.0", "", {}, "sha512-H2Cq6xNWMr4XwIkqzIz2AEyRx6IXuCIwC7KNYzGepX++qVz1BOLA/IbvMDrJ/JmzUwcTj/DAuv3+jAt6bspFyQ=="],
+  }
+}
