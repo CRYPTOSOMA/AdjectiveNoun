@@ -3,6 +3,7 @@ updates:
   - package-ecosystem: bun
     directories:
       - "/pkg/npm"
+      - "/site"
     schedule:
       interval: cron
       cronjob: "17 9 1,15 * *"
