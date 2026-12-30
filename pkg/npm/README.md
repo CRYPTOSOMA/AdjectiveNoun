@@ -1,7 +1,6 @@
 # AdjectiveNoun
 
 Names like `SneakyMeadowlark`, `GlacialLake`, `EternalVessel`, `PlaidBanshee` and `ObedientEmber`.
-Easy to say, easy to picture, no plurals, no slurs.
 
 ```sh
 npm i adjectivenoun@beta
