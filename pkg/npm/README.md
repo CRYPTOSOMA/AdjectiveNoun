@@ -1,6 +1,6 @@
 # AdjectiveNoun
 
-Names like `StealthyJaguar`, `PearlyBanjo`, `GranularGalleon` and `ShadowyInvader`.
+Names like `SneakyMeadowlark`, `GlacialLake`, `EternalVessel`, `PlaidBanshee` and `ObedientEmber`.
 Every word is picked by hand: easy to say, easy to picture, no plurals, no slurs.
 
 ```sh
