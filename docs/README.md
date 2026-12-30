@@ -15,8 +15,8 @@ npm i adjectivenoun@beta
 ```js
 import { imfeelinglucky } from 'adjectivenoun'
 
-imfeelinglucky()          // 'ShrewdOak'
-imfeelinglucky()          // 'InvisibleOval'
+imfeelinglucky()          // 'GlitchedWallaby'
+imfeelinglucky()          // 'WobblyDoppelganger'
 ```
 
 ## Hash
@@ -26,19 +26,19 @@ Give it anything and get a name. The same input always gives the same name.
 ```js
 import { adjectiveNoun } from 'adjectivenoun'
 
-adjectiveNoun('hello')    // 'PneumaticPumpkin'
-adjectiveNoun('abc')      // 'QuantumCliff'
+adjectiveNoun('hello')    // 'SpellboundStowaway'
+adjectiveNoun('abc')      // 'PeppyShipwreck'
 ```
 
-There are 2,569 adjectives and 3,361 nouns, so 8,634,409 names, and every one is equally likely.
-Use a name as a label, not an ID: once you have named about 3,500 things, two sharing a name is as likely as not.
+There are 2,019 adjectives and 2,546 nouns, so 5,140,374 names, and every one is equally likely.
+Use a name as a label, not an ID: once you have named about 2,700 things, two sharing a name is as likely as not.
 
 ## Change the words
 
-Edit [`adjectives.txt`](../list-builder/adjectives.txt) or [`nouns.txt`](../list-builder/nouns.txt), then:
+The word lists are generated from a dictionary by rules you can edit: [how it works](../list-builder/README.md).
 
 ```sh
-bun list-builder/check.mjs     # finds slurs, plurals and hard words
+bun list-builder/build.mjs     # makes the lists
 cd pkg/npm && bun install && bun run test
 ```
 

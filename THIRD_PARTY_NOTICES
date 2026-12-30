@@ -14,6 +14,7 @@ Source:  Wiktionary (https://en.wiktionary.org/), by its contributors, through t
          dump of 2026-10-30 from kaikki.org (https://kaikki.org/dictionary/English/),
          made with wiktextract (https://github.com/tatuylonen/wiktextract)
 Changes: only the spellings of some adjectives and nouns are kept, filtered and capitalised
+         by the rules in list-builder/
 
 Two more sources helped choose the words. Nothing else from them is included:
 
@@ -23,5 +24,5 @@ wordfreq (https://github.com/rspeer/wordfreq), by Robyn Speer, for how common a 
          OpenSubtitles (http://www.opensubtitles.org/) through OPUS, and the SUBTLEX word lists
          by Marc Brysbaert et al., which are freely available
          (http://crr.ugent.be/programs-data/subtitle-frequencies)
-WordNet  (https://wordnet.princeton.edu/), Copyright 2006 by Princeton University, for which
-         nouns are things such as animals and objects
+WordNet  (https://wordnet.princeton.edu/), Copyright 2006 by Princeton University, for what
+         kind of thing a noun is and which adjectives are alike

@@ -54,8 +54,8 @@ test('imfeelinglucky gives a different name from the lists each time',()=>{
 })
 
 test('known names',()=>{
-  expect(adjectiveNoun('hash')).toBe('FriskyAutobahn')
-  expect(adjectiveNoun('')).toBe('InvisibleOval')
-  expect(adjectiveNoun('abc')).toBe('QuantumCliff')
-  expect(adjectiveNoun(new TextEncoder().encode('hash'))).toBe('FriskyAutobahn')
+  expect(adjectiveNoun('hash')).toBe('BewitchedSeashore')
+  expect(adjectiveNoun('')).toBe('HardwoodDaydream')
+  expect(adjectiveNoun('abc')).toBe('PeppyShipwreck')
+  expect(adjectiveNoun(new TextEncoder().encode('hash'))).toBe('BewitchedSeashore')
 })

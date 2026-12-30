@@ -1,4 +1,4 @@
-/** Gives a random name, such as `ShrewdOak`. */
+/** Gives a random name, such as `GlitchedWallaby`. */
 export function imfeelinglucky(): string
 /**
  * Hashes `message` to a name. The same message always gives the same name.

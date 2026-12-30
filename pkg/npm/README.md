@@ -13,8 +13,8 @@ npm i adjectivenoun@beta
 ```js
 import { imfeelinglucky } from 'adjectivenoun'
 
-imfeelinglucky()          // 'ShrewdOak'
-imfeelinglucky()          // 'InvisibleOval'
+imfeelinglucky()          // 'GlitchedWallaby'
+imfeelinglucky()          // 'WobblyDoppelganger'
 ```
 
 ## Hash
@@ -24,12 +24,12 @@ Give it anything and get a name. The same input always gives the same name.
 ```js
 import { adjectiveNoun } from 'adjectivenoun'
 
-adjectiveNoun('hello')    // 'PneumaticPumpkin'
-adjectiveNoun('abc')      // 'QuantumCliff'
+adjectiveNoun('hello')    // 'SpellboundStowaway'
+adjectiveNoun('abc')      // 'PeppyShipwreck'
 ```
 
-There are 2,569 adjectives and 3,361 nouns, so 8,634,409 names, and every one is equally likely.
-Use a name as a label, not an ID: once you have named about 3,500 things, two sharing a name is as likely as not.
+There are 2,019 adjectives and 2,546 nouns, so 5,140,374 names, and every one is equally likely.
+Use a name as a label, not an ID: once you have named about 2,700 things, two sharing a name is as likely as not.
 
 Works in Node, Bun and browsers. Strings are hashed as UTF-8, and buffers and typed arrays as their bytes.
 
