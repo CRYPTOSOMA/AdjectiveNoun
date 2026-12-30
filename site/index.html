@@ -7,15 +7,18 @@
 <title>AdjectiveNoun</title>
 <link rel="icon" href="data:,">
 <style>
-  body{margin:0;min-height:100svh;display:grid;place-content:center;justify-items:center;gap:2rem;padding:1rem;box-sizing:border-box;background:#fff;color:#111;font-family:system-ui,sans-serif}
+  body{margin:0;min-height:100svh;display:grid;grid-template-rows:1fr auto;justify-items:center;padding:1rem;box-sizing:border-box;background:#fff;color:#111;font-family:system-ui,sans-serif}
+  main{display:grid;place-content:center;justify-items:center;gap:2rem}
   output{font-size:clamp(1.4rem,7vw,4rem);font-weight:600;letter-spacing:-.03em;min-height:1.2em;line-height:1.2;user-select:all}
   button{font:inherit;color:inherit;background:none;border:1px solid #ccc;border-radius:99px;padding:.7rem 1.4rem;cursor:pointer}
   button:hover{border-color:#111}
   a{color:#666;font-size:.9rem}
   a:hover{color:#111}
 </style>
-<output for="lucky"></output>
-<button id="lucky">I'm feeling lucky</button>
-<a href="https://github.com/CRYPTOSOMA/AdjectiveNoun">GitHub</a>
+<main>
+  <output for="lucky"></output>
+  <button id="lucky">I'm feeling lucky</button>
+</main>
+<footer><a href="https://github.com/CRYPTOSOMA/AdjectiveNoun">GitHub</a></footer>
 <script type="module" src="main.js"></script>
 </html>
