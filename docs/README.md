@@ -2,6 +2,8 @@
 
 **npm: [npmjs.com/package/adjectivenoun](https://www.npmjs.com/package/adjectivenoun)**
 
+**Try it: [adjectivenoun.pages.dev](https://adjectivenoun.pages.dev)**
+
 Names like `SneakyMeadowlark`, `GlacialLake`, `EternalVessel`, `PlaidBanshee` and `ObedientEmber`.
 
 ```sh

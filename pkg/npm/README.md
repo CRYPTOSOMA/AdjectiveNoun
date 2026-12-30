@@ -1,5 +1,7 @@
 # AdjectiveNoun
 
+**Try it: [adjectivenoun.pages.dev](https://adjectivenoun.pages.dev)**
+
 Names like `SneakyMeadowlark`, `GlacialLake`, `EternalVessel`, `PlaidBanshee` and `ObedientEmber`.
 
 ```sh
