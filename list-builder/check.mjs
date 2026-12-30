@@ -1,4 +1,4 @@
-// Checks adjectives.txt and nouns.txt, the hand-picked lists, against the English Wiktionary dump.
+// Checks adjectives.txt and nouns.txt against the English Wiktionary dump.
 // To add or remove a word, edit the list and run this. It prints every word that breaks a rule and fails.
 // Run: bun list-builder/check.mjs
 import{createReadStream,createWriteStream,existsSync,readFileSync}from'fs'
