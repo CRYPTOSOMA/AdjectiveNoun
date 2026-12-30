@@ -1,6 +1,6 @@
 {
   "name": "adjectivenoun",
-  "version": "0.1.1-beta",
+  "version": "0.1.2-beta",
   "description": "Random or hashed AdjectiveNoun names like QuantumCliff, from words that are easy to say. Beta: outputs are subject to change.",
   "type": "module",
   "main": "index.js",
