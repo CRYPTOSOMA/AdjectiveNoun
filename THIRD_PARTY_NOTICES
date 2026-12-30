@@ -13,13 +13,15 @@ License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). What co
 Source:  Wiktionary (https://en.wiktionary.org/), by its contributors, through the English
          dump of 2026-10-30 from kaikki.org (https://kaikki.org/dictionary/English/),
          made with wiktextract (https://github.com/tatuylonen/wiktextract)
-Changes: only the spellings of adjectives and nouns are kept, then filtered, capitalised
-         and deduplicated by the rules in list-builder/build.mjs
+Changes: only the spellings of some adjectives and nouns are kept, picked by hand
 
-Source:  wordfreq (https://github.com/rspeer/wordfreq), by Robyn Speer, its large English list
-Changes: used only to choose which words are common enough to keep; no frequencies are included
-Credits: wordfreq's data is built from, among others, Google Books Ngrams
+Two more sources helped choose the words. Nothing else from them is included:
+
+wordfreq (https://github.com/rspeer/wordfreq), by Robyn Speer, for how common a word is.
+         Its data is CC BY-SA 4.0 and built from, among others, Google Books Ngrams
          (http://books.google.com/ngrams), Wikipedia, the Leeds Internet Corpus, ParaCrawl,
          OpenSubtitles (http://www.opensubtitles.org/) through OPUS, and the SUBTLEX word lists
          by Marc Brysbaert et al., which are freely available
          (http://crr.ugent.be/programs-data/subtitle-frequencies)
+WordNet  (https://wordnet.princeton.edu/), Copyright 2006 by Princeton University, for which
+         nouns are things such as animals and objects

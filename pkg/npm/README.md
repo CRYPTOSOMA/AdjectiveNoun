@@ -1,46 +1,40 @@
 # AdjectiveNoun
 
-Hashes any input to a name made of an adjective and a noun, like `ResinousTurnstile`.
-Every word is one people use today and easy to say. Built on [SpeckHashX](https://www.npmjs.com/package/speckhashx).
+Names like `StealthyJaguar`, `PearlyBanjo`, `GranularGalleon` and `ShadowyInvader`.
+Every word is picked by hand: easy to say, easy to picture, no plurals, no slurs.
 
-> **Beta.** Outputs are subject to change.
+```sh
+npm i adjectivenoun@beta
+```
 
-## Use
+> **Beta.** The names an input gives can still change.
 
-`npm i adjectivenoun@beta` (works in Node, Bun and browsers):
+## Random name
+
+```js
+import { imfeelinglucky } from 'adjectivenoun'
+
+imfeelinglucky()          // 'ShrewdOak'
+imfeelinglucky()          // 'InvisibleOval'
+```
+
+## Hash
+
+Give it anything and get a name. The same input always gives the same name.
 
 ```js
 import { adjectiveNoun } from 'adjectivenoun'
 
-adjectiveNoun('hello')   // 'ResinousTurnstile'
-adjectiveNoun('abc')     // 'PeltedArc'
-adjectiveNoun('')        // 'AnthemicRevulsion'
-adjectiveNoun(bytes)     // the name for those bytes
+adjectiveNoun('hello')    // 'PneumaticPumpkin'
+adjectiveNoun('abc')      // 'QuantumCliff'
 ```
 
-Strings are hashed as UTF-8, and an `ArrayBuffer`, typed array or `DataView` as its bytes.
-The same input always gives the same name.
+There are 2,569 adjectives and 3,361 nouns, so 8,634,409 names, and every one is equally likely.
+Use a name as a label, not an ID: once you have named about 3,500 things, two sharing a name is as likely as not.
 
-## How it works
-
-There are 7,609 adjectives and 22,929 nouns, so 174,466,761 names.
-SpeckHashX hashes the message to 4 bytes, and that number picks the adjective and the noun.
-A number past the last whole pass over the names is thrown away and the message is hashed again, one byte longer.
-That happens for 2.5% of messages and makes every name equally likely.
-
-## Security
-
-| Bits | Tries to find two messages with the same name | Tries to find a message for a given name |
-|---|---|---|
-| 27.4 | 2<sup>13.7</sup> | 2<sup>27.4</sup> |
-
-A name is a label that is easy to read and say, not a fingerprint:
-among 15,600 messages, two sharing a name is as likely as not.
+Works in Node, Bun and browsers. Strings are hashed as UTF-8, and buffers and typed arrays as their bytes.
 
 ## License
 
-The code is [CC0 1.0](https://github.com/CRYPTOSOMA/AdjectiveNoun/blob/main/LICENSE): public domain.
-
-The word lists are not: they come from [Wiktionary](https://en.wiktionary.org/), by its contributors, chosen with
-[wordfreq](https://github.com/rspeer/wordfreq) by Robyn Speer, and stay under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
-The details are in [THIRD_PARTY_NOTICES](https://github.com/CRYPTOSOMA/AdjectiveNoun/blob/main/THIRD_PARTY_NOTICES).
+The code is [CC0](https://github.com/CRYPTOSOMA/AdjectiveNoun/blob/main/LICENSE), built on [SpeckHashX](https://www.npmjs.com/package/speckhashx).
+The word lists come from [Wiktionary](https://en.wiktionary.org/) and stay under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/): see [THIRD_PARTY_NOTICES](https://github.com/CRYPTOSOMA/AdjectiveNoun/blob/main/THIRD_PARTY_NOTICES).

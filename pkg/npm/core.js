@@ -1,12 +1,12 @@
 // Builds the hash for a list of adjectives A and a list of nouns S.
 // h(message, n) must give n hash bytes, with hashes of different lengths unrelated.
 export const make=(A,S,h)=>{
-  // N names in all. k is the fewest bytes that can count to N. Of the `span` values k bytes
-  // can take, only the first `even` are used: a whole number of passes over the names.
+  // N names in all. k is the fewest bytes with 16 or more values for each name. Of the `span` values
+  // k bytes can take, only the first `even` are used: a whole number of passes over the names.
   const N=A.length*S.length
-  if(N>2**48)throw RangeError('too many names for exact arithmetic')
+  if(N>2**44)throw RangeError('too many names for exact arithmetic')
   let k=1,span=256
-  while(span<N)span*=256,k++
+  while(span<N*16)span*=256,k++
   const even=span-span%N
   // A value past `even` is thrown away and the hash is asked again, one byte longer each time,
   // so every name keeps exactly the same share of the values.

@@ -1,7 +1,7 @@
 {
   "name": "adjectivenoun",
   "version": "0.1.0-beta",
-  "description": "Hashes any input to an AdjectiveNoun name that is modern and easy to say, every name equally likely. Built on SpeckHashX. Beta: outputs are subject to change.",
+  "description": "Random or hashed AdjectiveNoun names like QuantumCliff, from hand-picked words that are easy to say. Beta: outputs are subject to change.",
   "type": "module",
   "main": "index.js",
   "types": "index.d.ts",
@@ -20,5 +20,5 @@
     "speckhashx": "1.4.0"
   },
   "license": "CC0-1.0",
-  "keywords": ["hash", "names", "wordlist", "speckhashx", "wiktionary"]
+  "keywords": ["hash", "names", "random", "name-generator", "codename", "wordlist", "speckhashx", "wiktionary"]
 }

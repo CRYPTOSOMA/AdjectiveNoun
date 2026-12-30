@@ -1,8 +1,7 @@
 import{test,expect}from'bun:test'
-import{readFileSync}from'fs'
 import{make}from'./core.js'
 import{adjectives,nouns}from'./lists.js'
-import{adjectiveNoun}from'./index.js'
+import{adjectiveNoun,imfeelinglucky}from'./index.js'
 
 const words=(n,c)=>Array.from({length:n},(_,i)=>c+String.fromCharCode(97+i))
 // Runs every value k bytes can take through the hash and counts the names; `out` counts the values thrown away
@@ -43,14 +42,20 @@ test('the lists hold unique Capitalised words',()=>{
   }
 })
 
-test('the lists hold nothing that was left out by hand',()=>{
-  const out=new Set(readFileSync(`${import.meta.dirname}/../../list-builder/leave-out.txt`,'utf8').trim().split('\n'))
-  expect([...adjectives,...nouns].filter(w=>out.has(w.toLowerCase())||/pa?edo/i.test(w))).toEqual([])
+test('no noun ends in s',()=>expect(nouns.filter(w=>w.endsWith('s'))).toEqual([]))
+
+test('imfeelinglucky gives a different name from the lists each time',()=>{
+  const A=new Set(adjectives),N=new Set(nouns),l=Array.from({length:50},imfeelinglucky)
+  for(const s of l){
+    const[,a,n]=s.match(/^([A-Z][a-z]+)([A-Z][a-z]+)$/)
+    expect(A.has(a)&&N.has(n)).toBe(true)
+  }
+  expect(new Set(l).size).toBeGreaterThan(45)
 })
 
 test('known names',()=>{
-  expect(adjectiveNoun('hash')).toBe('MundaneLea')
-  expect(adjectiveNoun('')).toBe('AnthemicRevulsion')
-  expect(adjectiveNoun('abc')).toBe('PeltedArc')
-  expect(adjectiveNoun(new TextEncoder().encode('hash'))).toBe('MundaneLea')
+  expect(adjectiveNoun('hash')).toBe('FriskyAutobahn')
+  expect(adjectiveNoun('')).toBe('InvisibleOval')
+  expect(adjectiveNoun('abc')).toBe('QuantumCliff')
+  expect(adjectiveNoun(new TextEncoder().encode('hash'))).toBe('FriskyAutobahn')
 })

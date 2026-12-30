@@ -1,5 +1,7 @@
+/** Gives a random name, such as `ShrewdOak`. */
+export function imfeelinglucky(): string
 /**
- * Hashes `message` to an AdjectiveNoun name, such as `StormyExcursions`.
+ * Hashes `message` to a name. The same message always gives the same name.
  * A string is hashed as UTF-8; a buffer, typed array or DataView as its bytes.
  * Every name is equally likely.
  */
